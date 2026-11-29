@@ -29,7 +29,7 @@ Browse restaurants, inspect menus, customize items, manage a cart, review author
 ### Prerequisites (Linux)
 
 - Rust toolchain (`rustc` / `cargo` >= 1.75 via `rustup`)
-- Optional for desktop keyring integration: `pkg-config` and `libdbus-1-dev` (Debian/Ubuntu) or `dbus-devel` (Fedora) or `dbus` (Arch). `rusqlite` bundles SQLite and `reqwest` uses `rustls`, so no OpenSSL or system SQLite dev headers are required.
+- No `pkg-config`, `libdbus-1-dev`, `libsqlite3-dev`, or OpenSSL development headers are required (`reqwest` uses `rustls`, `rusqlite` bundles SQLite, and `keyring` uses pure-Rust D-Bus/keyutils).
 
 ### Quick Install & Run (Linux)
 

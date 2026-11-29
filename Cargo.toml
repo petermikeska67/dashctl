@@ -42,7 +42,7 @@ url = "2.5"
 uuid = { version = "1.11", features = ["v4", "serde"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-keyring = { version = "3.6", features = ["sync-secret-service", "linux-native", "crypto-rust"] }
+keyring = { version = "3.6", features = ["linux-native-async-persistent", "async-io", "crypto-rust"] }
 
 [target.'cfg(not(target_os = "linux"))'.dependencies]
 keyring = { version = "3.6", features = ["windows-native", "apple-native"] }
