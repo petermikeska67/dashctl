@@ -31,13 +31,6 @@ fn cli_help_and_mock_read_commands_work() {
         .assert()
         .success()
         .stdout(predicate::str::contains("order-prev-001"));
-
-    Command::cargo_bin("doordash")
-        .unwrap()
-        .args(["--mock", "--json", "search", "pizza"])
-        .assert()
-        .success()
-        .stdout(predicate::str::contains("Napoli Wood-Fired Pizza"));
 }
 
 #[test]

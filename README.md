@@ -1,6 +1,8 @@
 # `dashctl`
 
-A Linux-native DoorDash consumer CLI and terminal UI (`ratatui`) written in Rust.
+An **unofficial**, Linux-native DoorDash consumer CLI and terminal UI (`ratatui`) written in Rust.
+
+> **Disclaimer:** `dashctl` is an independent, unofficial personal-use project and is **not** affiliated with, endorsed by, sponsored by, or supported by DoorDash, Inc. DoorDash is a registered trademark of DoorDash, Inc. This project is unrelated to DoorDash's official [`doordash-oss/doordash-cli`](https://github.com/doordash-oss/doordash-cli) repository. Use of your DoorDash account remains subject to DoorDash's Consumer Terms of Service.
 
 Browse restaurants, inspect menus, customize items, manage a cart, review authoritative checkout totals, place explicitly confirmed orders, track active deliveries, view order history, and reorder from Linux without keeping the DoorDash mobile app or browser open for everyday use.
 
@@ -33,27 +35,27 @@ Browse restaurants, inspect menus, customize items, manage a cart, review author
 
 ### Quick Install & Run (Linux)
 
-Clone the repository and install both `doordash` and `dashctl` commands into your PATH:
+Clone the repository and install `dashctl` into your `PATH`:
 
 ```bash
-git clone https://github.com/petermikeska67/doordash-cli.git
-cd doordash-cli
+git clone https://github.com/petermikeska67/dashctl.git
+cd dashctl
 cargo install --path .
 ```
 
 Then run directly from anywhere:
 
 ```bash
-doordash auth login      # sign in
-doordash                 # launch interactive terminal UI
-doordash search "pizza"  # or use CLI subcommands (`doordash` and `dashctl` are identical)
+dashctl auth login      # sign in
+dashctl                 # launch interactive terminal UI
+dashctl search "pizza"  # or use CLI subcommands
 ```
 
-Or install pre-built release binaries into `~/.local/bin`:
+Or install the release binary into `~/.local/bin`:
 
 ```bash
-git clone https://github.com/petermikeska67/doordash-cli.git
-cd doordash-cli
+git clone https://github.com/petermikeska67/dashctl.git
+cd dashctl
 ./scripts/install-linux.sh
 ```
 
